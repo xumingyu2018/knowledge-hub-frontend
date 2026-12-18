@@ -30,7 +30,7 @@ export default function DashboardPage() {
   }, [user])
 
   return (
-    <div>
+    <div style={{ display: 'grid', gridTemplateRows: 'auto auto 1fr', minHeight: '100%' }}>
       <Row gutter={16}>
         <Col span={6}>
           <Card>
